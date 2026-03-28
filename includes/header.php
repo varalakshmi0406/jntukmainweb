@@ -60,12 +60,12 @@
             <!-- Desktop navigation -->
             <div class="desktop-nav">
                 <ul class="main-menu">
-                    <li class="active"><a href="index.html">Home</a></li>
-                    <li><a href="about.php">About</a></li>
-                    <li><a href="administration.php">Administration</a></li>
-                    <li><a href="academics.php">Academics</a></li>
+                    <li class="active"><a href="/">Home</a></li>
+                    <li><a href="about">About</a></li>
+                    <li><a href="administration">Administration</a></li>
+                    <li><a href="academics">Academics</a></li>
                     <li><a href="#">Campus Schools</a></li>
-                    <li><a href="examinations.php">Examinations</a></li>
+                    <li><a href="examinations">Examinations</a></li>
                     <li><a href="#">Accreditations</a></li>
                     <li><a href="#">Notifications</a></li>
                     <li><a href="#">Contacts</a></li>
@@ -80,11 +80,11 @@
         <div class="responsive-menu" id="responsiveMenu">
             <ul class="mobile-nav-list">
                 <li><a href="/">Home</a></li>
-                <li><a href="about.php">About</a></li>
-                <li><a href="administration.php">Administration</a></li>
-                <li><a href="academics.php">Academics</a></li>
+                <li><a href="about">About</a></li>
+                <li><a href="administration">Administration</a></li>
+                <li><a href="academics">Academics</a></li>
                 <li><a href="#">Campus Schools</a></li>
-                <li><a href="examinations.php">Examinations</a></li>
+                <li><a href="examinations">Examinations</a></li>
                 <li><a href="#">Accreditations</a></li>
                 <li><a href="#">Notifications</a></li>
                 <li><a href="#">Contacts</a></li>
